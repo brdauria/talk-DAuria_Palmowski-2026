@@ -20,6 +20,7 @@ Reveal.initialize({
   pdfMaxPagesPerSlide: 1,
   plugins: [RevealMath.MathJax3],
   mathjax3: {
+    mathjax: "thirdparty/mathjax/es5/tex-mml-chtml.js",
     tex: {
       inlineMath: [["$", "$"], ["\\(", "\\)"]],
       displayMath: [["$$", "$$"], ["\\[", "\\]"]],
